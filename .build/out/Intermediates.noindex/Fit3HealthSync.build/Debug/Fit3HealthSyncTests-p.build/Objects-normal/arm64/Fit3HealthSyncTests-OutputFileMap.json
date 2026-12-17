@@ -1,0 +1,59 @@
+{
+  "" : {
+    "diagnostics" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/Fit3HealthSyncTests-primary.dia",
+    "emit-module-dependencies" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/Fit3HealthSyncTests-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/Fit3HealthSyncTests-primary-emit-module.dia",
+    "pch" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/Fit3HealthSyncTests-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/Fit3HealthSyncTests-primary.swiftdeps"
+  },
+  "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/DerivedSources/test_entry_point.swift" : {
+    "const-values" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/test_entry_point.swiftconstvalues",
+    "dependencies" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/test_entry_point.d",
+    "diagnostics" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/test_entry_point.dia",
+    "index-unit-output-path" : "/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/test_entry_point.o",
+    "llvm-bc" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/test_entry_point.bc",
+    "object" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/test_entry_point.o",
+    "swift-dependencies" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/test_entry_point.swiftdeps",
+    "swiftmodule" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/test_entry_point~partial.swiftmodule"
+  },
+  "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/Tests/Fit3HealthSyncTests/BLEStateTests.swift" : {
+    "const-values" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/BLEStateTests.swiftconstvalues",
+    "dependencies" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/BLEStateTests.d",
+    "diagnostics" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/BLEStateTests.dia",
+    "index-unit-output-path" : "/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/BLEStateTests.o",
+    "llvm-bc" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/BLEStateTests.bc",
+    "object" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/BLEStateTests.o",
+    "swift-dependencies" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/BLEStateTests.swiftdeps",
+    "swiftmodule" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/BLEStateTests~partial.swiftmodule"
+  },
+  "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/Tests/Fit3HealthSyncTests/HealthKitSyncTests.swift" : {
+    "const-values" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/HealthKitSyncTests.swiftconstvalues",
+    "dependencies" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/HealthKitSyncTests.d",
+    "diagnostics" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/HealthKitSyncTests.dia",
+    "index-unit-output-path" : "/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/HealthKitSyncTests.o",
+    "llvm-bc" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/HealthKitSyncTests.bc",
+    "object" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/HealthKitSyncTests.o",
+    "swift-dependencies" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/HealthKitSyncTests.swiftdeps",
+    "swiftmodule" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/HealthKitSyncTests~partial.swiftmodule"
+  },
+  "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/Tests/Fit3HealthSyncTests/PacketParserTests.swift" : {
+    "const-values" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/PacketParserTests.swiftconstvalues",
+    "dependencies" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/PacketParserTests.d",
+    "diagnostics" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/PacketParserTests.dia",
+    "index-unit-output-path" : "/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/PacketParserTests.o",
+    "llvm-bc" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/PacketParserTests.bc",
+    "object" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/PacketParserTests.o",
+    "swift-dependencies" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/PacketParserTests.swiftdeps",
+    "swiftmodule" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/PacketParserTests~partial.swiftmodule"
+  },
+  "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/Tests/Fit3HealthSyncTests/PersistenceTests.swift" : {
+    "const-values" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/PersistenceTests.swiftconstvalues",
+    "dependencies" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/PersistenceTests.d",
+    "diagnostics" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/PersistenceTests.dia",
+    "index-unit-output-path" : "/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/PersistenceTests.o",
+    "llvm-bc" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/PersistenceTests.bc",
+    "object" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/PersistenceTests.o",
+    "swift-dependencies" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/PersistenceTests.swiftdeps",
+    "swiftmodule" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncTests-p.build/Objects-normal/arm64/PersistenceTests~partial.swiftmodule"
+  }
+}

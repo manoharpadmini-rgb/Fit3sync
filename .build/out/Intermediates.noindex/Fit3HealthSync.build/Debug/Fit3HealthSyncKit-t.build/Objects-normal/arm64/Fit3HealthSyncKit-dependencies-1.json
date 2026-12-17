@@ -1,0 +1,399 @@
+[
+  {
+    "isFramework" : true,
+    "moduleName" : "Combine",
+    "modulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/Combine-3IIAZLQ705EBN.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreFoundation",
+    "modulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/CoreFoundation-3V3ZVB6MCHJE8.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreLocation",
+    "modulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/CoreLocation-2OQF8SL6B3J6I.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Darwin",
+    "modulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/Darwin-30C4V3A40IJ34.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Dispatch",
+    "modulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/Dispatch-1B8HFFXOD7NE8.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "Foundation",
+    "modulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/Foundation-2HWHTR3D0CSRE.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "HealthKit",
+    "modulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/HealthKit-305SU5WTHBN3Y.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "IOKit",
+    "modulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/IOKit-3GV2WRI6RFCAF.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "ObjectiveC",
+    "modulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/ObjectiveC-1T9J6W62JDFM7.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Observation",
+    "modulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/Observation-X4KVT5I1B7ER.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Swift",
+    "modulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/Swift-2V0WEYTPBOXU2.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "SwiftOnoneSupport",
+    "modulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftOnoneSupport-A7C8S52QK998.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "System",
+    "modulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/System-32VHKQUKNRXNW.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "UniformTypeIdentifiers",
+    "modulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/UniformTypeIdentifiers-3EABKOL2W7W7B.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "XPC",
+    "modulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/XPC-209AA7X30FVH8.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_Builtin_float",
+    "modulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_float-2ZN5OLAG45VWR.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_Concurrency",
+    "modulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/_Concurrency-15R1FUKQ9GS54.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation1",
+    "modulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation1-327CLSIBISE57.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation2",
+    "modulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation2-2EP6GGJD13J7T.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation3",
+    "modulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation3-IGVZH321KYX.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_StringProcessing",
+    "modulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/_StringProcessing-6GN0SMDF5Z6R.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "os",
+    "modulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/os-DRTHUESWMZ4J.swiftmodule"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CFNetwork.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/CFNetwork-8MZU3CWII86P6DT2VQZWE04I5.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CFNetwork"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreBluetooth.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/CoreBluetooth-5ZZB2ZVFNGT8WD6EUSU8ZKLP4.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreBluetooth"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreFoundation.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/CoreFoundation-8MIL30PYERLNJ455L05QAWZMC.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreFoundation"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreLocation.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/CoreLocation-F3M6POUU511RBQ9SY81ZAR7MV.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreLocation"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreServices.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/CoreServices-D4VMM43Y2JK4BBEQ9RNEAXG8D.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreServices"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/Darwin.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/Darwin-9EA8EVJ8F8JJQUBDYDFGHFH9S.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Darwin"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/DiskArbitration.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/DiskArbitration-CMS8M99F31XEYA82VJ83HKZOA.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "DiskArbitration"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/dispatch.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/Dispatch-29XVWYC0LHY0SYAK14O1XUQVC.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Dispatch"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Foundation.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/Foundation-89QL3IPB1Z18DF8GEVXIXKEY.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Foundation"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/HealthKit.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/HealthKit-E89DSGFGOHXSK4W27QFH1J1J5.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "HealthKit"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/IOKit.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/IOKit-8X290WW3KPPB02MM4VF7OZLD3.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "IOKit"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinBasic.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/MachO-9Q45KFN3A4R6GCTFNXXAQ328M.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "MachO"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/ObjectiveC.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/ObjectiveC-6J6DYQSJ4LVILNSCU4PGV06WT.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ObjectiveC"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Security.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/Security-DGKKVGX9H6CBDHWAUZG2OBX21.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Security"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/lib\/swift\/shims\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftShims-A9C0RNRI3KZXIR52PKWTTCEEP.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "SwiftShims"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/UniformTypeIdentifiers.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/UniformTypeIdentifiers-58W2KKNCWZQQGGTRA1B996QWJ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "UniformTypeIdentifiers"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/xpc.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/XPC-3IPLM2T3KNW8FYLPT3G494RZ4.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "XPC"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinFoundation1.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/_AvailabilityInternal-83HQDMFI55FOLQMCGNCLF2APH.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_AvailabilityInternal"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_float-28ZT8YHDMXI73I6VCUOSUYOC4.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_float"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_inttypes-848GI4LQDGPHGTEI3JGQT5DX5.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_inttypes"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_limits-3ZHGE7TX6NRIUPQER2I7C8W34.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_limits"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdarg-DXQ9W4UW0UYSRZMIEECKWZMC2.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdarg"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdatomic-EE9DX6I1QFST8ZEQ0TXU2ZB4F.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdatomic"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdbool-9AH2CXG996ZUE5TZKKJ82Y111.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdbool"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stddef-HGPOINJDFWG5BESVIBCDKG4Y.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stddef"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdint-B9MXTCFJXFLZO8QN0VTKBPYZR.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdint"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinFoundation1.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation1-BX393ZB59RIAR0PZXBZLNM8C4.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation1"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinFoundation2.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation2-9U6PFBXX6XWD5TVQ5AN4503J.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation2"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinFoundation3.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation3-75KV3V00I2QA60BWA46W5WVJI.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation3"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/_LocationEssentials.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/_LocationEssentials-6M5ZRETCRVCA73S8G106TRLXH.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_LocationEssentials"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/lib\/swift\/shims\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/_SwiftConcurrencyShims-B11TEQCI13E12WJBUIEFT7O2M.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_SwiftConcurrencyShims"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/launch.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/launch-2OP9LNQBUQKTDB37F9VU247OX.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "launch"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/libDER\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/libDER-81WVOYOIZD7ILESBW01KCTZT.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "libDER"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/libkern.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/libkern-BYTE4MMB1FLUU6NBOGIDMP8UN.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "libkern"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/os.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/os-1JTWH2I9Z0ZZBAEPGC9FBPVKA.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "os"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/os.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/os_object-3QTL8ESL0DEEBCGBUPKU9NZI3.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "os_object"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/os.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/os_workgroup-5IG8DI1TSHDA0Z40DLHOKXYVN.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "os_workgroup"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/ptrauth-3VSNPA305E31I483ZX11R32QP.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ptrauth"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/ptrcheck-4L8MPCTO66BV7DSPKCZEXQHP7.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ptrcheck"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/c_standard_library.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/string_h-A9Y3GEDVW588SGTA5TT3YKNCB.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "string_h"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinFoundation2.modulemap",
+    "clangModulePath" : "\/Users\/manohar\/.gemini\/antigravity\/scratch\/Fit3HealthSync\/.build\/out\/SDKExplicitPrecompiledModules\/sys_types-C1SGWONERXQEFOWV2NKI5TZT4.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "sys_types"
+  }
+]

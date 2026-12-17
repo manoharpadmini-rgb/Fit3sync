@@ -1,0 +1,23 @@
+{
+  "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/Fit3HealthSync/App/AppState.swift" : {
+    "const-values" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncKit-t.build/Objects-normal/arm64/AppState.swiftconstvalues",
+    "dependencies" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncKit-t.build/Objects-normal/arm64/AppState.d",
+    "diagnostics" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncKit-t.build/Objects-normal/arm64/AppState.dia",
+    "object" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncKit-t.build/Objects-normal/arm64/AppState.o",
+    "swift-dependencies" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncKit-t.build/Objects-normal/arm64/AppState.swiftdeps"
+  },
+  "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/Fit3HealthSync/Core/BLE/BLEManager.swift" : {
+    "const-values" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncKit-t.build/Objects-normal/arm64/BLEManager.swiftconstvalues",
+    "dependencies" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncKit-t.build/Objects-normal/arm64/BLEManager.d",
+    "diagnostics" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncKit-t.build/Objects-normal/arm64/BLEManager.dia",
+    "object" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncKit-t.build/Objects-normal/arm64/BLEManager.o",
+    "swift-dependencies" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncKit-t.build/Objects-normal/arm64/BLEManager.swiftdeps"
+  },
+  "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/Fit3HealthSync/Core/BLE/BLEMockDevice.swift" : {
+    "const-values" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncKit-t.build/Objects-normal/arm64/BLEMockDevice.swiftconstvalues",
+    "dependencies" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncKit-t.build/Objects-normal/arm64/BLEMockDevice.d",
+    "diagnostics" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncKit-t.build/Objects-normal/arm64/BLEMockDevice.dia",
+    "object" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncKit-t.build/Objects-normal/arm64/BLEMockDevice.o",
+    "swift-dependencies" : "/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/.build/out/Intermediates.noindex/Fit3HealthSync.build/Debug/Fit3HealthSyncKit-t.build/Objects-normal/arm64/BLEMockDevice.swiftdeps"
+  }
+}

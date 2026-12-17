@@ -1,0 +1,4 @@
+module Fit3HealthSyncKit {
+header "Fit3HealthSyncKit-Swift.h"
+export *
+}

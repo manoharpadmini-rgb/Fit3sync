@@ -1,0 +1,11 @@
+Target dependency graph (4 targets)
+Target 'AllIncludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'Fit3HealthSyncTests-product' in project 'Fit3HealthSync'
+➜ Dependency on target 'Fit3HealthSyncTests-product' in project 'Fit3HealthSync' via transitive dependency through 'Fit3HealthSyncTests-test-runner'
+➜ Explicit dependency on target 'Fit3HealthSyncKit-product' in project 'Fit3HealthSync'
+➜ Explicit dependency on target 'Fit3HealthSyncKit' in project 'Fit3HealthSync'
+Target 'Fit3HealthSyncKit-product' in project 'Fit3HealthSync'
+➜ Explicit dependency on target 'Fit3HealthSyncKit' in project 'Fit3HealthSync'
+Target 'Fit3HealthSyncTests-product' in project 'Fit3HealthSync'
+➜ Explicit dependency on target 'Fit3HealthSyncKit' in project 'Fit3HealthSync'
+Target 'Fit3HealthSyncKit' in project 'Fit3HealthSync' (no dependencies)

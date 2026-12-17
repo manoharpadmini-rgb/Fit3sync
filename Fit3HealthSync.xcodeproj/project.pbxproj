@@ -1,0 +1,422 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000010000000000000001 /* Fit3HealthSyncApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000001 /* Fit3HealthSyncApp.swift */; };
+		A10000020000000000000001 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000020000000000000001 /* AppState.swift */; };
+		A10000030000000000000001 /* HealthMetricModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000030000000000000001 /* HealthMetricModels.swift */; };
+		A10000040000000000000001 /* BLEModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000040000000000000001 /* BLEModels.swift */; };
+		A10000050000000000000001 /* TelemetryPacketParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000050000000000000001 /* TelemetryPacketParser.swift */; };
+		A10000060000000000000001 /* StandardGATTDecoders.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000060000000000000001 /* StandardGATTDecoders.swift */; };
+		A10000070000000000000001 /* Fit3VendorDecoders.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000070000000000000001 /* Fit3VendorDecoders.swift */; };
+		A10000080000000000000001 /* HealthDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000080000000000000001 /* HealthDataStore.swift */; };
+		A10000090000000000000001 /* SyncWatermarkStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000090000000000000001 /* SyncWatermarkStore.swift */; };
+		A10000100000000000000001 /* BLEManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000100000000000000001 /* BLEManager.swift */; };
+		A10000110000000000000001 /* BLEMockDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000110000000000000001 /* BLEMockDevice.swift */; };
+		A10000120000000000000001 /* HealthStoreProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000120000000000000001 /* HealthStoreProtocol.swift */; };
+		A10000130000000000000001 /* HealthKitSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000130000000000000001 /* HealthKitSyncService.swift */; };
+		A10000140000000000000001 /* SamsungHealthTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000140000000000000001 /* SamsungHealthTheme.swift */; };
+		A10000150000000000000001 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000150000000000000001 /* DashboardView.swift */; };
+		A10000160000000000000001 /* DailyRingsCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000160000000000000001 /* DailyRingsCard.swift */; };
+		A10000170000000000000001 /* MetricDetailCharts.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000170000000000000001 /* MetricDetailCharts.swift */; };
+		A10000180000000000000001 /* WorkoutListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000180000000000000001 /* WorkoutListView.swift */; };
+		A10000190000000000000001 /* DeviceScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000190000000000000001 /* DeviceScannerView.swift */; };
+		A10000200000000000000001 /* GATTInspectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000200000000000000001 /* GATTInspectorView.swift */; };
+		A10000210000000000000001 /* HealthSyncView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000210000000000000001 /* HealthSyncView.swift */; };
+		A10000220000000000000001 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000220000000000000001 /* MainTabView.swift */; };
+		A10000230000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10000230000000000000001 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B10000000000000000000001 /* Fit3HealthSync.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Fit3HealthSync.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000010000000000000001 /* Fit3HealthSyncApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fit3HealthSyncApp.swift; sourceTree = "<group>"; };
+		B10000020000000000000001 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		B10000030000000000000001 /* HealthMetricModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthMetricModels.swift; sourceTree = "<group>"; };
+		B10000040000000000000001 /* BLEModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BLEModels.swift; sourceTree = "<group>"; };
+		B10000050000000000000001 /* TelemetryPacketParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelemetryPacketParser.swift; sourceTree = "<group>"; };
+		B10000060000000000000001 /* StandardGATTDecoders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandardGATTDecoders.swift; sourceTree = "<group>"; };
+		B10000070000000000000001 /* Fit3VendorDecoders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fit3VendorDecoders.swift; sourceTree = "<group>"; };
+		B10000080000000000000001 /* HealthDataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthDataStore.swift; sourceTree = "<group>"; };
+		B10000090000000000000001 /* SyncWatermarkStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncWatermarkStore.swift; sourceTree = "<group>"; };
+		B10000100000000000000001 /* BLEManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BLEManager.swift; sourceTree = "<group>"; };
+		B10000110000000000000001 /* BLEMockDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BLEMockDevice.swift; sourceTree = "<group>"; };
+		B10000120000000000000001 /* HealthStoreProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthStoreProtocol.swift; sourceTree = "<group>"; };
+		B10000130000000000000001 /* HealthKitSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitSyncService.swift; sourceTree = "<group>"; };
+		B10000140000000000000001 /* SamsungHealthTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SamsungHealthTheme.swift; sourceTree = "<group>"; };
+		B10000150000000000000001 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		B10000160000000000000001 /* DailyRingsCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyRingsCard.swift; sourceTree = "<group>"; };
+		B10000170000000000000001 /* MetricDetailCharts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetricDetailCharts.swift; sourceTree = "<group>"; };
+		B10000180000000000000001 /* WorkoutListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutListView.swift; sourceTree = "<group>"; };
+		B10000190000000000000001 /* DeviceScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceScannerView.swift; sourceTree = "<group>"; };
+		B10000200000000000000001 /* GATTInspectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GATTInspectorView.swift; sourceTree = "<group>"; };
+		B10000210000000000000001 /* HealthSyncView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthSyncView.swift; sourceTree = "<group>"; };
+		B10000220000000000000001 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		B10000230000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B10000240000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B10000250000000000000001 /* Fit3HealthSync.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Fit3HealthSync.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C10000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D10000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				D10000010000000000000001 /* Fit3HealthSync */,
+				D10000020000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D10000010000000000000001 /* Fit3HealthSync */ = {
+			isa = PBXGroup;
+			children = (
+				D10000030000000000000001 /* App */,
+				D10000040000000000000001 /* Core */,
+				D10000050000000000000001 /* UI */,
+				D10000060000000000000001 /* Resources */,
+			);
+			path = Fit3HealthSync;
+			sourceTree = "<group>";
+		};
+		D10000020000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000001 /* Fit3HealthSync.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D10000030000000000000001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B10000010000000000000001 /* Fit3HealthSyncApp.swift */,
+				B10000020000000000000001 /* AppState.swift */,
+				B10000240000000000000001 /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D10000040000000000000001 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				D10000070000000000000001 /* Models */,
+				D10000080000000000000001 /* Parsing */,
+				D10000090000000000000001 /* Persistence */,
+				D10000100000000000000001 /* BLE */,
+				D10000110000000000000001 /* HealthKit */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		D10000050000000000000001 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				D10000120000000000000001 /* Theme */,
+				D10000130000000000000001 /* Dashboard */,
+				D10000140000000000000001 /* Device */,
+				D10000150000000000000001 /* Sync */,
+				B10000220000000000000001 /* MainTabView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		D10000060000000000000001 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B10000230000000000000001 /* Assets.xcassets */,
+				B10000250000000000000001 /* Fit3HealthSync.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		D10000070000000000000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B10000030000000000000001 /* HealthMetricModels.swift */,
+				B10000040000000000000001 /* BLEModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D10000080000000000000001 /* Parsing */ = {
+			isa = PBXGroup;
+			children = (
+				B10000050000000000000001 /* TelemetryPacketParser.swift */,
+				B10000060000000000000001 /* StandardGATTDecoders.swift */,
+				B10000070000000000000001 /* Fit3VendorDecoders.swift */,
+			);
+			path = Parsing;
+			sourceTree = "<group>";
+		};
+		D10000090000000000000001 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				B10000080000000000000001 /* HealthDataStore.swift */,
+				B10000090000000000000001 /* SyncWatermarkStore.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		D10000100000000000000001 /* BLE */ = {
+			isa = PBXGroup;
+			children = (
+				B10000100000000000000001 /* BLEManager.swift */,
+				B10000110000000000000001 /* BLEMockDevice.swift */,
+			);
+			path = BLE;
+			sourceTree = "<group>";
+		};
+		D10000110000000000000001 /* HealthKit */ = {
+			isa = PBXGroup;
+			children = (
+				B10000120000000000000001 /* HealthStoreProtocol.swift */,
+				B10000130000000000000001 /* HealthKitSyncService.swift */,
+			);
+			path = HealthKit;
+			sourceTree = "<group>";
+		};
+		D10000120000000000000001 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				B10000140000000000000001 /* SamsungHealthTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		D10000130000000000000001 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				B10000150000000000000001 /* DashboardView.swift */,
+				B10000160000000000000001 /* DailyRingsCard.swift */,
+				B10000170000000000000001 /* MetricDetailCharts.swift */,
+				B10000180000000000000001 /* WorkoutListView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		D10000140000000000000001 /* Device */ = {
+			isa = PBXGroup;
+			children = (
+				B10000190000000000000001 /* DeviceScannerView.swift */,
+				B10000200000000000000001 /* GATTInspectorView.swift */,
+			);
+			path = Device;
+			sourceTree = "<group>";
+		};
+		D10000150000000000000001 /* Sync */ = {
+			isa = PBXGroup;
+			children = (
+				B10000210000000000000001 /* HealthSyncView.swift */,
+			);
+			path = Sync;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E10000010000000000000001 /* Fit3HealthSync */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F10000020000000000000001 /* Build configuration list for PBXNativeTarget "Fit3HealthSync" */;
+			buildPhases = (
+				E20000010000000000000001 /* Sources */,
+				C10000010000000000000001 /* Frameworks */,
+				E30000010000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Fit3HealthSync;
+			productName = Fit3HealthSync;
+			productReference = B10000000000000000000001 /* Fit3HealthSync.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E00000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+			};
+			buildConfigurationList = F10000010000000000000001 /* Build configuration list for PBXProject "Fit3HealthSync" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D10000000000000000000001;
+			productRefGroup = D10000020000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E10000010000000000000001 /* Fit3HealthSync */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E30000010000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000230000000000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E20000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000001 /* Fit3HealthSyncApp.swift in Sources */,
+				A10000020000000000000001 /* AppState.swift in Sources */,
+				A10000030000000000000001 /* HealthMetricModels.swift in Sources */,
+				A10000040000000000000001 /* BLEModels.swift in Sources */,
+				A10000050000000000000001 /* TelemetryPacketParser.swift in Sources */,
+				A10000060000000000000001 /* StandardGATTDecoders.swift in Sources */,
+				A10000070000000000000001 /* Fit3VendorDecoders.swift in Sources */,
+				A10000080000000000000001 /* HealthDataStore.swift in Sources */,
+				A10000090000000000000001 /* SyncWatermarkStore.swift in Sources */,
+				A10000100000000000000001 /* BLEManager.swift in Sources */,
+				A10000110000000000000001 /* BLEMockDevice.swift in Sources */,
+				A10000120000000000000001 /* HealthStoreProtocol.swift in Sources */,
+				A10000130000000000000001 /* HealthKitSyncService.swift in Sources */,
+				A10000140000000000000001 /* SamsungHealthTheme.swift in Sources */,
+				A10000150000000000000001 /* DashboardView.swift in Sources */,
+				A10000160000000000000001 /* DailyRingsCard.swift in Sources */,
+				A10000170000000000000001 /* MetricDetailCharts.swift in Sources */,
+				A10000180000000000000001 /* WorkoutListView.swift in Sources */,
+				A10000190000000000000001 /* DeviceScannerView.swift in Sources */,
+				A10000200000000000000001 /* GATTInspectorView.swift in Sources */,
+				A10000210000000000000001 /* HealthSyncView.swift in Sources */,
+				A10000220000000000000001 /* MainTabView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F20000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F20000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F20000030000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Fit3HealthSync/Resources/Fit3HealthSync.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Fit3HealthSync/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fit3healthsync.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F20000040000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Fit3HealthSync/Resources/Fit3HealthSync.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Fit3HealthSync/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fit3healthsync.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F10000010000000000000001 /* Build configuration list for PBXProject "Fit3HealthSync" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F20000010000000000000001 /* Debug */,
+				F20000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F10000020000000000000001 /* Build configuration list for PBXNativeTarget "Fit3HealthSync" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F20000030000000000000001 /* Debug */,
+				F20000040000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E00000010000000000000001 /* Project object */;
+}

@@ -1,0 +1,12 @@
+/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/Fit3HealthSync/App/AppState.swift
+/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/Fit3HealthSync/Core/BLE/BLEManager.swift
+/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/Fit3HealthSync/Core/BLE/BLEMockDevice.swift
+/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/Fit3HealthSync/Core/HealthKit/HealthKitSyncService.swift
+/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/Fit3HealthSync/Core/HealthKit/HealthStoreProtocol.swift
+/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/Fit3HealthSync/Core/Models/BLEModels.swift
+/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/Fit3HealthSync/Core/Models/HealthMetricModels.swift
+/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/Fit3HealthSync/Core/Parsing/Fit3VendorDecoders.swift
+/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/Fit3HealthSync/Core/Parsing/StandardGATTDecoders.swift
+/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/Fit3HealthSync/Core/Parsing/TelemetryPacketParser.swift
+/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/Fit3HealthSync/Core/Persistence/HealthDataStore.swift
+/Users/manohar/.gemini/antigravity/scratch/Fit3HealthSync/Fit3HealthSync/Core/Persistence/SyncWatermarkStore.swift
